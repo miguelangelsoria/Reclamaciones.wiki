@@ -1,1 +1,1 @@
-[Requerimientos](https://github.com/miguelangelsoria/Reclamaciones/blob/develop/Requerimientos%20bd)
+https://github.com/miguelangelsoria/Reclamaciones/blob/develop/Requerimientos
