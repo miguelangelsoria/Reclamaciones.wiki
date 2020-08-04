@@ -1,1 +1,0 @@
-[Requerimientos](https://github.com/miguelangelsoria/Reclamaciones/blob/develop/Requerimientos)
