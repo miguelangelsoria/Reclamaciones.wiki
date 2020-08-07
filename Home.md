@@ -1,1 +1,1 @@
-Welcome to the Reclamaciones wiki!
+Contiene archivos para el desarrollo e implementación de una aplicación de registro de reclamaciones.
