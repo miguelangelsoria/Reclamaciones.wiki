@@ -1,1 +1,0 @@
-[servidos de aplicaciones](https://github.com/miguelangelsoria/Reclamaciones/blob/develop/Requerimientos)
